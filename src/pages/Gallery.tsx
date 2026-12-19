@@ -14,11 +14,11 @@ import redCharger from '@/assets/gallery/IMG_2739.png';
 import chargerGroup from '@/assets/gallery/IMG_2740.png';
 import wrappedCharger from '@/assets/gallery/IMG_2741.png';
 import twinCharger from '@/assets/gallery/IMG_2742.png';
-import mma500BlueWelder from '@/assets/gallery/IMG_2848.png';
-import arc350OrangeWelder from '@/assets/gallery/IMG_2851.png';
-import arc400RedWelder from '@/assets/gallery/IMG_2849.png';
-import compactRedWelderTop from '@/assets/gallery/IMG_2850.png';
-import dualDialRedWelder from '@/assets/gallery/IMG_2847.png';
+import mma500BlueWelder from '@/assets/gallery/IMG_2848.PNG';
+import arc350OrangeWelder from '@/assets/gallery/IMG_2851.PNG';
+import arc400RedWelder from '@/assets/gallery/IMG_2849.PNG';
+import compactRedWelderTop from '@/assets/gallery/IMG_2850.PNG';
+import dualDialRedWelder from '@/assets/gallery/IMG_2847.PNG';
 
 type Category = 'All' | 'Chargers' | 'Welding Machines' | 'Compressors' | 'Components';
 
