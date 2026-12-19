@@ -27,8 +27,7 @@ export default function Footer() {
               <span className="font-serif text-xl font-medium tracking-wide">WELDING HOUSE</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream-100/40">
-              A premium digital showcase demonstrating how a professional
-              practice can present itself with distinction.
+              Heavy-duty inverter welding machines, custom industrial battery charger cabinets, and air compressors in Lahore, Pakistan.
             </p>
           </div>
 
@@ -63,7 +62,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 text-sm text-cream-100/50">
                 <MessageCircle size={16} className="text-gold-400/60" />
-                <a href="https://wa.me/923349838115" className="transition-colors hover:text-gold-300">+92 334 9838115</a>
+                <a href="https://wa.me" className="transition-colors hover:text-gold-300">+92 334 9838115</a>
               </li>
             </ul>
           </div>
@@ -82,7 +81,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="flex flex-col items-center justify-between gap-4 pt-8 sm:flex-row">
           <p className="text-xs text-cream-100/30">
-            Sample design for demonstration purposes. All content is illustrative.
+            Lahore, Pakistan — Custom Fabrication & Industrial Equipment.
           </p>
           <p className="text-xs text-cream-100/30">
             &copy; {new Date().getFullYear()} LTS Welding House. All rights reserved.
