@@ -14,6 +14,11 @@ import redCharger from '@/assets/gallery/IMG_2739.png';
 import chargerGroup from '@/assets/gallery/IMG_2740.png';
 import wrappedCharger from '@/assets/gallery/IMG_2741.png';
 import twinCharger from '@/assets/gallery/IMG_2742.png';
+import mma500BlueWelder from '@/assets/gallery/IMG_2848.png';
+import arc350OrangeWelder from '@/assets/gallery/IMG_2851.png';
+import arc400RedWelder from '@/assets/gallery/IMG_2849.png';
+import compactRedWelderTop from '@/assets/gallery/IMG_2850.png';
+import dualDialRedWelder from '@/assets/gallery/IMG_2847.png';
 
 type GalleryPhoto = {
   id: string;
@@ -25,20 +30,25 @@ type GalleryPhoto = {
 };
 
 const GALLERY_PHOTOS: GalleryPhoto[] = [
-  { id: '01', title: 'LTS Charger Collection', description: 'A coordinated collection of LTS charger cabinets.', date: '2026-03-09', image: chargerCollection, transparent: true },
+  { id: '01', title: 'Six-Unit Blue Charger Stack', description: 'A coordinated stack of six blue LTS charger cabinets.', date: '2026-03-09', image: chargerCollection, transparent: true },
   { id: '02', title: 'Coil Assembly', description: 'Detailed copper coil assembly with labeled connections.', date: '2026-03-21', image: coilAssemblyOne, transparent: true },
-  { id: '03', title: 'PUMA Air Compressor', description: 'Compact air compressor prepared for workshop service.', date: '2026-04-02', image: airCompressor, transparent: true },
-  { id: '04', title: 'Dual Charger System', description: 'Twin charger system with precision control panels.', date: '2026-04-11', image: dualCharger, transparent: true },
-  { id: '05', title: 'Red Charger Unit', description: 'A completed red LTS charging cabinet.', date: '2026-04-18', image: redCharger, transparent: true },
-  { id: '06', title: 'Four-Unit Charger Set', description: 'Four charger units arranged as a complete set.', date: '2026-04-25', image: chargerGroup, transparent: true },
-  { id: '07', title: 'Wrapped Delivery Unit', description: 'A protected charger unit prepared for delivery.', date: '2026-05-03', image: wrappedCharger, transparent: true },
-  { id: '08', title: 'Twin Red Charger Build', description: 'Two finished LTS cabinets with matching detailing.', date: '2026-05-10', image: twinCharger, transparent: true },
-  { id: '09', title: 'Blue Charger Cabinet', description: 'A blue LTS charger cabinet with dual meters.', date: '2026-05-17', image: newBlueCharger, transparent: true },
-  { id: '10', title: 'PUMA Compressor Pair', description: 'Matching PUMA air compressors in contrasting finishes.', date: '2026-05-24', image: newCompressorPair, transparent: true },
-  { id: '11', title: 'PUMA Compressor Collection', description: 'A red and blue PUMA compressor collection.', date: '2026-05-31', image: newPumaCompressors, transparent: true },
-  { id: '12', title: 'Blue Charger Detail', description: 'A detailed blue LTS charger cabinet.', date: '2026-06-07', image: blueChargerDetail, transparent: true },
-  { id: '13', title: 'Blue Charger Alternate', description: 'A second blue charger cabinet with refined front detailing.', date: '2026-06-14', image: blueChargerAlternate, transparent: true },
-  { id: '14', title: 'Turquoise Compressor Pair', description: 'A matching pair of turquoise PUMA compressors.', date: '2026-06-21', image: turquoiseCompressorPair, transparent: true },
+  { id: '03', title: 'PUMA Air Compressor', description: 'Compact red PUMA air compressor prepared for workshop service.', date: '2026-04-02', image: airCompressor, transparent: true },
+  { id: '04', title: 'Dual Charger System', description: 'Twin green-faced charger system with precision control panels.', date: '2026-04-11', image: dualCharger, transparent: true },
+  { id: '05', title: 'Stacked Red Charger Pair', description: 'Two stacked red LTS charging cabinets built for heavy-duty use.', date: '2026-04-18', image: redCharger, transparent: true },
+  { id: '06', title: 'Four-Unit Red Charger Set', description: 'Four red-framed charger units arranged as a complete set.', date: '2026-04-25', image: chargerGroup, transparent: true },
+  { id: '07', title: 'Wrapped Delivery Unit', description: 'A protected charger unit wrapped and prepared for delivery.', date: '2026-05-03', image: wrappedCharger, transparent: true },
+  { id: '08', title: 'Twin Red Charger Build', description: 'Two finished red LTS cabinets with matching front detailing.', date: '2026-05-10', image: twinCharger, transparent: true },
+  { id: '09', title: 'Twin Red Charger Cabinets', description: 'Side-by-side red LTS charger cabinets with dual meters.', date: '2026-05-17', image: newBlueCharger, transparent: true },
+  { id: '10', title: 'Blue LTS Charger Cabinet', description: 'A finished blue LTS charger cabinet with precision meters.', date: '2026-05-24', image: newCompressorPair, transparent: true },
+  { id: '11', title: 'Red & Turquoise PUMA Compressor Pair', description: 'A red and turquoise PUMA air compressor pair.', date: '2026-05-31', image: newPumaCompressors, transparent: true },
+  { id: '12', title: 'Blue Charger Detail', description: 'A detailed blue and white LTS charger cabinet.', date: '2026-06-07', image: blueChargerDetail, transparent: true },
+  { id: '13', title: 'Wheeled Blue LTS Charger Cabinet', description: 'A mobile blue LTS charger cabinet with refined front detailing.', date: '2026-06-14', image: blueChargerAlternate, transparent: true },
+  { id: '14', title: 'Turquoise Compressor Pair', description: 'A matching pair of turquoise PUMA air compressors.', date: '2026-06-21', image: turquoiseCompressorPair, transparent: true },
+  { id: '15', title: 'LTS MMA-500A DC Inverter Welder', description: 'Heavy-duty blue LTS MMA-500A inverter welder with digital display and dual control dials.', date: '2026-06-28', image: mma500BlueWelder, transparent: true },
+  { id: '16', title: 'LTS ARC-350 Inverter Welder', description: 'Compact orange LTS ARC-350 inverter welding machine with digital current meter.', date: '2026-07-05', image: arc350OrangeWelder, transparent: true },
+  { id: '17', title: 'LTS ARC-400 Inverter Welder', description: 'Rugged red LTS ARC-400 inverter welder with reinforced corner bumpers.', date: '2026-07-12', image: arc400RedWelder, transparent: true },
+  { id: '18', title: 'LTS Compact Inverter Welder (Top View)', description: 'Portable red and light-grey LTS inverter welding unit with heavy-duty top handle.', date: '2026-07-19', image: compactRedWelderTop, transparent: true },
+  { id: '19', title: 'LTS Dual-Dial Inverter Welder', description: 'Red and light-grey LTS inverter welder featuring a digital meter and dual adjustment knobs.', date: '2026-07-26', image: dualDialRedWelder, transparent: true },
 ];
 
 export default function Gallery() {
@@ -72,7 +82,6 @@ export default function Gallery() {
                     alt={photo.title}
                     className={`h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-105 ${photo.transparent ? 'p-3' : ''}`}
                   />
-
                 </div>
                 <div className="px-2 pb-2 pt-5">
                   <p className="text-xs uppercase tracking-ultra-wide text-gold-600">{photo.date}</p>
