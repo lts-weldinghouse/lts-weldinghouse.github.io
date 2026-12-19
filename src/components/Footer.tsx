@@ -21,10 +21,10 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-3 text-cream-50">
-              <span className="flex h-9 w-9 items-center justify-center border border-gold-400/60 text-gold-300">
-                <span className="font-serif text-lg font-semibold leading-none">L</span>
+              <span className="flex h-9 items-center justify-center border border-gold-400/60 px-2.5 text-gold-300">
+                <span className="font-serif text-lg font-semibold leading-none">LTS</span>
               </span>
-              <span className="font-serif text-xl font-medium tracking-wide">LTS WELDING HOUSE</span>
+              <span className="font-serif text-xl font-medium tracking-wide">WELDING HOUSE</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream-100/40">
               A premium digital showcase demonstrating how a professional
