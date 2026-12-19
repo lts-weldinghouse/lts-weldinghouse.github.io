@@ -128,14 +128,6 @@ export default function Gallery() {
       </section>
 
       {selectedPhoto && (
-        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink-950/95 p-6 backdrop-blur-sm" onClick={() => setSelectedPhoto(null)}>
-          <div className="relative w-full max-w-4xl" onClick={(event) => event.stopPropagation()}>
-            <button onClick={() => setSelectedPhoto(null)} className="absolute -right-2 -top-12 text-cream-50 transition-colors hover:text-gold-300" aria-label="Close photo preview">
-              <X size={28} />
-            </button>
-            <img src={selectedPhoto.image} alt={selectedPhoto.title} className="max-h-[72vh] w-full object-contain" />
-            <div className="mt-5 text-center">
-      {selectedPhoto && (
         <div
           className="fixed inset-0 z-[60] flex items-center justify-center bg-ink-950/95 p-6 backdrop-blur-sm"
           onClick={() => setSelectedPhoto(null)}
