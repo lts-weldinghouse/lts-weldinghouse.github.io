@@ -27,7 +27,7 @@ type GalleryPhoto = {
 const GALLERY_PHOTOS: GalleryPhoto[] = [
   { id: '01', title: 'LTS Charger Collection', description: 'A coordinated collection of LTS charger cabinets.', date: '2026-03-09', image: chargerCollection, transparent: true },
   { id: '02', title: 'Coil Assembly', description: 'Detailed copper coil assembly with labeled connections.', date: '2026-03-21', image: coilAssemblyOne, transparent: true },
-  { id: '03', title: 'PUKKA Air Compressor', description: 'Compact air compressor prepared for workshop service.', date: '2026-04-02', image: airCompressor, transparent: true },
+  { id: '03', title: 'PUMA Air Compressor', description: 'Compact air compressor prepared for workshop service.', date: '2026-04-02', image: airCompressor, transparent: true },
   { id: '04', title: 'Dual Charger System', description: 'Twin charger system with precision control panels.', date: '2026-04-11', image: dualCharger, transparent: true },
   { id: '05', title: 'Red Charger Unit', description: 'A completed red LTS charging cabinet.', date: '2026-04-18', image: redCharger, transparent: true },
   { id: '06', title: 'Four-Unit Charger Set', description: 'Four charger units arranged as a complete set.', date: '2026-04-25', image: chargerGroup, transparent: true },
