@@ -32,7 +32,7 @@ export default function Home() {
             <div className="flex items-center gap-4 animate-fade-up" style={{ animationDelay: '300ms', opacity: 0 }}>
               <span className="h-px w-12 bg-gold-400" />
               <span className="text-xs font-medium uppercase tracking-ultra-wide text-gold-300">
-                Professional Studio
+                LAHORE • INDUSTRIAL SUPPLY
               </span>
             </div>
 
@@ -40,17 +40,15 @@ export default function Home() {
               className="mt-6 font-serif text-5xl leading-[1.1] text-cream-50 sm:text-6xl lg:text-7xl xl:text-8xl animate-fade-up"
               style={{ animationDelay: '500ms', opacity: 0 }}
             >
-              Crafted Excellence
-              <span className="block text-gold-300 italic">in Every Detail</span>
+              Engineered Power
+              <span className="block text-gold-300 italic">Built for Heavy Duty</span>
             </h1>
 
             <p
               className="mt-8 max-w-lg text-lg leading-relaxed text-cream-100/70 animate-fade-up"
               style={{ animationDelay: '700ms', opacity: 0 }}
             >
-              A demonstration of how a refined digital presence can elevate a
-              professional practice — communicating credibility, expertise, and
-              trust from the first impression.
+              Supplying Lahore’s workshops and industries with heavy-duty MMA & ARC inverter welding machines, custom industrial battery charger cabinets, and PUMA air compressors.
             </p>
 
             <div
@@ -61,7 +59,7 @@ export default function Home() {
                 to="/contact"
                 className="btn-shine group flex items-center justify-center gap-3 bg-gold-500 px-7 py-4 text-sm font-semibold tracking-wide text-ink-950 transition-all duration-300 hover:bg-gold-400"
               >
-                Book a Consultation
+                Request a Quote
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
               <Link
